@@ -1,0 +1,6 @@
+{
+  "name": "MethaCare KKM — Pengurusan Rawatan Methadone Offline",
+  "description": "Aplikasi offline pengurusan pesakit methadone berpandukan Polisi & SOP Program Rawatan Methadone KKM (Edisi Kedua, Mei 2016): kedatangan, pendispensan DOT/DBB, temujanji, ujian darah & RTK, saringan urin berkala, dan reten bulanan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
